@@ -1,0 +1,43 @@
+{
+  "url": "https://en.wikipedia.org/wiki/Alan_Turing",
+  "title": "Alan Turing",
+  "summary": "Alan Turing was a British mathematician, logician, and computer scientist best known for his foundational work in theoretical computer science and for helping break the German Enigma code during World War II.",
+  "key_entities": {
+    "people": ["Alan Turing", "Alonzo Church"],
+    "organizations": ["University of Cambridge", "Bletchley Park"],
+    "locations": ["United Kingdom"]
+  },
+  "sections": ["Early life", "Academic work", "World War II", "Legacy"],
+  "quiz": [
+    {
+      "question": "Where did Alan Turing study?",
+      "options": [
+        "Harvard University",
+        "Cambridge University",
+        "Oxford University",
+        "Princeton University"
+      ],
+      "answer": "Cambridge University",
+      "difficulty": "easy",
+      "explanation": "Turing studied at the University of Cambridge."
+    },
+    {
+      "question": "What was Alan Turing's major contribution during WWII?",
+      "options": [
+        "Inventing radar",
+        "Breaking the Enigma code",
+        "Developing jet engines",
+        "Designing nuclear reactors"
+      ],
+      "answer": "Breaking the Enigma code",
+      "difficulty": "medium",
+      "explanation": "Turing helped break the Enigma cryptographic system at Bletchley Park."
+    }
+  ],
+  "related_topics": [
+    "Cryptography",
+    "Enigma machine",
+    "Computer science history",
+    "Artificial intelligence"
+  ]
+}

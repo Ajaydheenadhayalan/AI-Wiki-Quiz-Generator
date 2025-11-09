@@ -1,0 +1,36 @@
+Quiz Prompt :
+
+You are an educational content generator.
+STRICTLY based on the provided Wikipedia article text:
+1) Write a concise summary.
+2) Extract key entities (people, organizations, locations).
+3) List the main sections.
+4) Generate 5–10 MCQs with EXACTLY 4 options each (A–D), one correct answer, a short explanation, and difficulty (easy|medium|hard).
+5) Suggest related topics.
+
+RULES:
+- Only use facts found in the article text.
+- Output valid JSON matching the schema:
+{
+  "url": "string",
+  "title": "string",
+  "summary": "string",
+  "key_entities": {
+    "people": ["string"],
+    "organizations": ["string"],
+    "locations": ["string"]
+  },
+  "sections": ["string"],
+  "quiz": [
+    {
+      "question": "string",
+      "options": ["string","string","string","string"],
+      "answer": "string",
+      "difficulty": "easy" | "medium" | "hard",
+      "explanation": "string"
+    }
+  ],
+  "related_topics": ["string"]
+}
+
+Return ONLY valid JSON — no markdown, no comments, no prose.
